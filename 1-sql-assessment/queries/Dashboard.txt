@@ -1,0 +1,3 @@
+Idea for visualization based on the table is a inventory monitoring dashboard for management positions
+to be able to monitor item stocks especially items like perishables. A monitoring dashboard to track
+whether a branch has adequate supplies to last or whether it needs more/less depending on stock IN, OUT, EXP, etc.

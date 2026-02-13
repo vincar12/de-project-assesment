@@ -1,0 +1,98 @@
+2026-02-12 11:50:06,458 - INFO - Log file: join_and_format_20260212_115006.log
+2026-02-12 11:50:06,459 - INFO - Loading cleaned Excel files...
+2026-02-12 11:50:07,506 - INFO - ✓ City data loaded: 514 rows
+2026-02-12 11:50:07,506 - INFO - ✓ Asset data loaded: 4908 rows
+
+2026-02-12 11:50:07,506 - INFO - ================================================================================
+2026-02-12 11:50:07,506 - INFO - VALIDATION: Before Merge
+2026-02-12 11:50:07,507 - INFO - ================================================================================
+
+2026-02-12 11:50:07,512 - INFO - 
+2026-02-12 11:50:07,512 - INFO - ================================================================================
+2026-02-12 11:50:07,513 - INFO - MERGE: Joining City and Asset Data
+2026-02-12 11:50:07,513 - INFO - ================================================================================
+
+2026-02-12 11:50:07,528 - INFO - ✓ Merged on 'City' column
+2026-02-12 11:50:07,528 - INFO - ✓ Result: 4908 rows
+
+2026-02-12 11:50:07,529 - WARNING - ⚠ Found 8 orphaned records (no city match):
+2026-02-12 11:50:07,529 - WARNING -   - Funcloc: 100000008266, City: JAKARTA, SiteName: Macias, Mcguire and Mitchell
+2026-02-12 11:50:07,529 - WARNING -   - Funcloc: 100000008268, City: JAKARTA, SiteName: Knight-Rodriguez
+2026-02-12 11:50:07,530 - WARNING -   - Funcloc: 100000008274, City: JAKARTA, SiteName: Johnson Inc
+2026-02-12 11:50:07,530 - WARNING -   - Funcloc: 100000008277, City: JAKARTA, SiteName: Thomas Group
+2026-02-12 11:50:07,530 - WARNING -   - Funcloc: 100000008279, City: JAKARTA, SiteName: Watkins Inc
+2026-02-12 11:50:07,530 - WARNING -   - Funcloc: 100000008281, City: JAKARTA, SiteName: Fuller, Cervantes and Stephens
+2026-02-12 11:50:07,530 - WARNING -   - Funcloc: 100000008284, City: JAKARTA, SiteName: Harris Group
+2026-02-12 11:50:07,530 - WARNING -   - Funcloc: 100000008285, City: JAKARTA, SiteName: Blackwell-Medina
+2026-02-12 11:50:07,530 - INFO - 
+2026-02-12 11:50:07,531 - INFO - ================================================================================
+2026-02-12 11:50:07,531 - INFO - FORMAT: Generating Internal Site IDs
+2026-02-12 11:50:07,531 - INFO - ================================================================================
+
+2026-02-12 11:50:07,534 - INFO - Processing 4900 valid records for ID generation
+
+2026-02-12 11:50:07,579 - INFO - ✓ Generated internal_site_id for 4900 records
+2026-02-12 11:50:07,580 - INFO - 
+Sample generated IDs:
+2026-02-12 11:50:07,580 - INFO -   ADL-10-001 - Clark-Baker
+2026-02-12 11:50:07,580 - INFO -   ADL-10-002 - Sanchez-Jackson
+2026-02-12 11:50:07,580 - INFO -   ADL-10-003 - Ruiz Group
+2026-02-12 11:50:07,581 - INFO -   ADL-10-004 - Anderson, Hayes and Mendez
+2026-02-12 11:50:07,581 - INFO -   ADL-10-005 - Bishop, Smith and Greene
+2026-02-12 11:50:07,581 - INFO - 
+2026-02-12 11:50:07,581 - INFO - ================================================================================
+2026-02-12 11:50:07,581 - INFO - FINAL OUTPUT: Selecting Columns
+2026-02-12 11:50:07,581 - INFO - ================================================================================
+
+2026-02-12 11:50:07,588 - INFO - ✓ Selected 9 columns:
+2026-02-12 11:50:07,588 - INFO -   - internal_site_id
+2026-02-12 11:50:07,588 - INFO -   - SiteName
+2026-02-12 11:50:07,588 - INFO -   - Address1
+2026-02-12 11:50:07,589 - INFO -   - Address2
+2026-02-12 11:50:07,589 - INFO -   - Address3
+2026-02-12 11:50:07,589 - INFO -   - City
+2026-02-12 11:50:07,589 - INFO -   - Province
+2026-02-12 11:50:07,589 - INFO -   - Region
+2026-02-12 11:50:07,589 - INFO -   - Funcloc
+2026-02-12 11:50:07,589 - INFO - 
+Final dataset: 4900 rows × 9 columns
+
+2026-02-12 11:50:07,590 - INFO - ================================================================================
+2026-02-12 11:50:07,590 - INFO - VALIDATION: Final Data Quality
+2026-02-12 11:50:07,590 - INFO - ================================================================================
+
+2026-02-12 11:50:07,595 - INFO - ✓ No null values in final dataset
+
+2026-02-12 11:50:07,597 - INFO - ✓ No duplicate internal_site_id values
+
+2026-02-12 11:50:07,614 - INFO - ================================================================================
+2026-02-12 11:50:07,614 - INFO - INVALID RECORDS LOG
+2026-02-12 11:50:07,614 - INFO - ================================================================================
+
+2026-02-12 11:50:07,614 - INFO - ✓ Logged 8 invalid records to: Invalid_Records_20260212_115007.xlsx
+
+2026-02-12 11:50:07,614 - INFO - ================================================================================
+2026-02-12 11:50:07,614 - INFO - SAVE: Writing Final Excel File
+2026-02-12 11:50:07,614 - INFO - ================================================================================
+
+2026-02-12 11:50:08,446 - INFO - ✓ Saved to: Merged_Site_Data_20260212_115007.xlsx
+2026-02-12 11:50:08,446 - INFO -   File path: /Users/vincartheoseta/Hacktiv/Phase Z/TAN test/2-etl-assignment/data/Merged_Site_Data_20260212_115007.xlsx
+2026-02-12 11:50:08,446 - INFO -   Rows: 4900
+2026-02-12 11:50:08,446 - INFO -   Columns: 9
+
+2026-02-12 11:50:08,446 - INFO - ================================================================================
+2026-02-12 11:50:08,446 - INFO - FINAL SUMMARY
+2026-02-12 11:50:08,447 - INFO - ================================================================================
+
+2026-02-12 11:50:08,447 - INFO - Input Records:
+2026-02-12 11:50:08,447 - INFO -   - Asset records: 4908
+2026-02-12 11:50:08,447 - INFO -   - City records: 514
+
+2026-02-12 11:50:08,447 - INFO - Output Records:
+2026-02-12 11:50:08,447 - INFO -   - Valid merged records: 4900
+2026-02-12 11:50:08,447 - INFO -   - Invalid/orphaned records: 8
+
+2026-02-12 11:50:08,447 - INFO - Files Created:
+2026-02-12 11:50:08,447 - INFO -   - Merged_Site_Data_20260212_115007.xlsx
+2026-02-12 11:50:08,447 - INFO -   - Invalid_Records_20260212_115007.xlsx
+2026-02-12 11:50:08,447 - INFO - 

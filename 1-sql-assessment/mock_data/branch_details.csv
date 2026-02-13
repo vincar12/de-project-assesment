@@ -1,0 +1,11 @@
+branch_code,branch_name,region_id,operation_start_date,is_active,max_capacity,last_renovation_date
+BR001,Jessicamouth Branch,3,2022-10-03,True,2749,
+BR002,Port Katelynhaven Branch,1,2021-03-07,False,4094,2025-11-27
+BR003,South Daniel Branch,4,2021-02-05,True,2007,
+BR004,Lake Ian Branch,1,2020-08-01,True,2187,
+BR005,Romeroton Branch,4,2020-01-05,True,3682,2024-07-12
+BR006,East Amy Branch,3,2021-07-07,True,4638,2022-03-08
+BR007,North Erin Branch,3,2021-12-06,False,2416,2022-06-28
+BR008,Fletcherberg Branch,5,2022-09-10,False,2045,2024-06-01
+BR009,Port Bruce Branch,3,2021-09-26,True,2791,2022-09-06
+BR010,Angelabury Branch,3,2020-03-19,True,4748,2025-01-21

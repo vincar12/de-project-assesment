@@ -1,0 +1,123 @@
+2026-02-11 22:45:24 - INFO - ================================================================================
+2026-02-11 22:45:24 - INFO - EXCEL FILE VALIDATION STARTED
+2026-02-11 22:45:24 - INFO - ================================================================================
+2026-02-11 22:45:24 - INFO - City file: /Users/vincartheoseta/Hacktiv/Phase Z/TAN test/2-etl-assignment/data/City Indonesia.xlsx
+2026-02-11 22:45:24 - INFO - Asset file: /Users/vincartheoseta/Hacktiv/Phase Z/TAN test/2-etl-assignment/data/Assessment Data Asset Dummy.xlsx
+2026-02-11 22:45:24 - INFO - Log file: /Users/vincartheoseta/Hacktiv/Phase Z/TAN test/2-etl-assignment/logs/validation_20260211_224524.log
+2026-02-11 22:45:24 - INFO - 
+2026-02-11 22:45:24 - INFO - Loading Excel files...
+2026-02-11 22:45:25 - INFO - ✓ Files loaded successfully
+2026-02-11 22:45:25 - DEBUG - City Indonesia: 514 rows, 5 columns
+2026-02-11 22:45:25 - DEBUG - Assessment Data Asset: 4908 rows, 6 columns
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - INFO - ================================================================================
+2026-02-11 22:45:25 - INFO - VALIDATING: City Indonesia.xlsx (Master Data)
+2026-02-11 22:45:25 - INFO - ================================================================================
+2026-02-11 22:45:25 - INFO - ✓ All required fields present in City Indonesia
+2026-02-11 22:45:25 - DEBUG -   Fields: City, CityCode, Province, Region, RegionalCode
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - INFO - ✓ No duplicate values in 'City' (City Indonesia)
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - WARNING - ✗ Found 13 duplicate values in 'CityCode':
+2026-02-11 22:45:25 - DEBUG -   - LGS: 2 occurrences
+2026-02-11 22:45:25 - DEBUG -   - JAP: 2 occurrences
+2026-02-11 22:45:25 - DEBUG -   - KDR: 2 occurrences
+2026-02-11 22:45:25 - DEBUG -   - SPN: 2 occurrences
+2026-02-11 22:45:25 - DEBUG -   - KPG: 2 occurrences
+2026-02-11 22:45:25 - DEBUG -   - PLP: 2 occurrences
+2026-02-11 22:45:25 - DEBUG -   - TUL: 2 occurrences
+2026-02-11 22:45:25 - DEBUG -   - MJK: 2 occurrences
+2026-02-11 22:45:25 - DEBUG -   - GST: 2 occurrences
+2026-02-11 22:45:25 - DEBUG -   - SRG: 2 occurrences
+2026-02-11 22:45:25 - DEBUG -   ... and 3 more
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - INFO - ✓ No missing values in City Indonesia
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - INFO - ✓ All data formats valid in City Indonesia file
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - INFO - ✓ RegionalCode range: 1 to 11
+2026-02-11 22:45:25 - DEBUG -   Total unique codes: 11
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - INFO - ✓ CityCode length distribution:
+2026-02-11 22:45:25 - DEBUG -   - 3 characters: 514 codes
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - INFO - ================================================================================
+2026-02-11 22:45:25 - INFO - VALIDATING: Assessment Data Asset Dummy.xlsx
+2026-02-11 22:45:25 - INFO - ================================================================================
+2026-02-11 22:45:25 - INFO - ✓ All required fields present in Assessment Data Asset
+2026-02-11 22:45:25 - DEBUG -   Fields: Funcloc, Alamat1, Alamat2, Alamat3, Alamat4, SiteName
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - INFO - ✓ No duplicate values in 'Funcloc' (Assessment Data Asset)
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - WARNING - ⚠ Found missing values in Assessment Data Asset:
+2026-02-11 22:45:25 - DEBUG -   - Alamat2: 24 (0.49%)
+2026-02-11 22:45:25 - DEBUG -   - Alamat3: 31 (0.63%)
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - INFO - ✓ All data formats valid in Assessment Data Asset file
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - INFO - ✓ Funcloc range: 100000000002 to 100000059270
+2026-02-11 22:45:25 - DEBUG -   Total unique records: 4908
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - INFO - ================================================================================
+2026-02-11 22:45:25 - INFO - VALIDATING: Referential Integrity
+2026-02-11 22:45:25 - INFO - ================================================================================
+2026-02-11 22:45:25 - INFO - Checking: Assessment Data Asset (Alamat4) -> City Indonesia (City)
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - WARNING - ✗ Found 698 orphaned city references
+2026-02-11 22:45:25 - DEBUG - Affected rows: 4908
+2026-02-11 22:45:25 - DEBUG -   - 'ACEH BARAT' (8 records)
+2026-02-11 22:45:25 - DEBUG -   - 'ACEH BARAT DAYA' (4 records)
+2026-02-11 22:45:25 - DEBUG -   - 'ACEH BESAR' (9 records)
+2026-02-11 22:45:25 - DEBUG -   - 'ACEH JAYA' (4 records)
+2026-02-11 22:45:25 - DEBUG -   - 'ACEH SELATAN' (14 records)
+2026-02-11 22:45:25 - DEBUG -   - 'ACEH SINGKIL' (1 records)
+2026-02-11 22:45:25 - DEBUG -   - 'ACEH TAMIANG' (14 records)
+2026-02-11 22:45:25 - DEBUG -   - 'ACEH TENGAH' (7 records)
+2026-02-11 22:45:25 - DEBUG -   - 'ACEH TENGGARA' (6 records)
+2026-02-11 22:45:25 - DEBUG -   - 'ACEH TIMUR' (16 records)
+2026-02-11 22:45:25 - DEBUG -   - 'ACEH UTARA' (22 records)
+2026-02-11 22:45:25 - DEBUG -   - 'AGAM' (19 records)
+2026-02-11 22:45:25 - DEBUG -   - 'ALOR' (2 records)
+2026-02-11 22:45:25 - DEBUG -   - 'AMBON, KOTA' (7 records)
+2026-02-11 22:45:25 - DEBUG -   - 'ASAHAN' (28 records)
+2026-02-11 22:45:25 - DEBUG -   - 'Aceh Barat' (1 records)
+2026-02-11 22:45:25 - DEBUG -   - 'Aceh Barat Daya' (1 records)
+2026-02-11 22:45:25 - DEBUG -   - 'Aceh Besar' (1 records)
+2026-02-11 22:45:25 - DEBUG -   - 'Aceh Selatan' (2 records)
+2026-02-11 22:45:25 - DEBUG -   - 'Aceh Tengah' (4 records)
+2026-02-11 22:45:25 - DEBUG -   ... and 678 more orphaned cities
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - INFO - ================================================================================
+2026-02-11 22:45:25 - INFO - VALIDATION SUMMARY
+2026-02-11 22:45:25 - INFO - ================================================================================
+2026-02-11 22:45:25 - ERROR - ❌ ERRORS (2):
+2026-02-11 22:45:25 - ERROR -   1. Duplicate values in City Indonesia.CityCode: 13 unique duplicates
+2026-02-11 22:45:25 - ERROR -   2. Referential integrity violation: 698 orphaned city references in Alamat4 column
+2026-02-11 22:45:25 - WARNING - ⚠️  WARNINGS (1):
+2026-02-11 22:45:25 - WARNING -   1. Missing values found in Assessment Data Asset: {'Alamat2': 24, 'Alamat3': 31}
+2026-02-11 22:45:25 - INFO - 
+2026-02-11 22:45:25 - INFO - ================================================================================
+2026-02-11 22:45:25 - INFO - DETAILED RESULTS
+2026-02-11 22:45:25 - INFO - ================================================================================
+2026-02-11 22:45:25 - INFO - 
+City Indonesia File:
+2026-02-11 22:45:25 - DEBUG -   required_fields: PASS
+2026-02-11 22:45:25 - DEBUG -   duplicates: PASS
+2026-02-11 22:45:25 - DEBUG -   citycode_duplicates: FAIL
+2026-02-11 22:45:25 - DEBUG -   missing_values: PASS
+2026-02-11 22:45:25 - DEBUG -   data_formats: PASS
+2026-02-11 22:45:25 - DEBUG -   regional_code_range: PASS
+2026-02-11 22:45:25 - DEBUG -   citycode_format: PASS
+2026-02-11 22:45:25 - INFO - 
+Assessment Data Asset File:
+2026-02-11 22:45:25 - DEBUG -   required_fields: PASS
+2026-02-11 22:45:25 - DEBUG -   funcloc_duplicates: PASS
+2026-02-11 22:45:25 - DEBUG -   missing_values: WARNING
+2026-02-11 22:45:25 - DEBUG -   data_formats: PASS
+2026-02-11 22:45:25 - DEBUG -   funcloc_range: PASS
+2026-02-11 22:45:25 - INFO - 
+Referential Integrity:
+2026-02-11 22:45:25 - DEBUG -   orphaned_records: FAIL
+2026-02-11 22:45:25 - INFO - ================================================================================
+2026-02-11 22:45:25 - INFO - Validation completed. Log file: /Users/vincartheoseta/Hacktiv/Phase Z/TAN test/2-etl-assignment/logs/validation_20260211_224524.log
+2026-02-11 22:45:25 - INFO - ================================================================================

@@ -1,0 +1,31 @@
+product_code,product_name,category_l1,category_l2,category_l3,unit_cost,unit_price,supplier_id,minimum_stock,is_perishable
+PRD000001,Final Deep,Electronics,Computers,Staff,61.82,89.64,SUP006,421,False
+PRD000002,Gas Mrs,Clothing,Womens,Apply,246.69,584.66,SUP013,257,False
+PRD000003,Year At,Clothing,Mens,Seven,366.89,620.04,SUP005,292,False
+PRD000004,Health Peace,Clothing,Womens,Interview,87.38,242.92,SUP009,401,False
+PRD000005,Economy Morning,Sports,Accessories,Pick,44.67,129.99,SUP011,133,False
+PRD000006,Picture Deep,Clothing,Kids,Return,271.53,708.69,SUP009,229,False
+PRD000007,Car Eight,Groceries,Produce,Let,280.80,547.56,SUP020,300,True
+PRD000008,Win Someone,Home & Garden,Tools,Everyone,339.57,760.64,SUP009,346,False
+PRD000009,Candidate Clear,Groceries,Dairy,When,270.44,508.43,SUP001,231,True
+PRD000010,Mr Environmental,Electronics,Accessories,Crime,187.88,272.43,SUP001,485,False
+PRD000011,Action Safe,Home & Garden,Furniture,My,325.36,758.09,SUP005,202,False
+PRD000012,Near Left,Sports,Equipment,Pattern,165.85,431.21,SUP017,498,False
+PRD000013,Upon Mouth,Clothing,Kids,Remember,459.97,988.94,SUP002,105,False
+PRD000014,Amount International,Sports,Apparel,Step,370.03,1087.89,SUP017,479,False
+PRD000015,Seven Receive,Sports,Equipment,Customer,476.79,715.18,SUP001,28,False
+PRD000016,Technology Could,Electronics,Phones,Site,43.41,119.38,SUP006,349,False
+PRD000017,About They,Home & Garden,Tools,Customer,413.05,1164.80,SUP010,153,False
+PRD000018,Blue Service,Home & Garden,Decor,Apply,182.41,425.02,SUP013,416,False
+PRD000019,Cause Bar,Groceries,Dairy,Trial,175.84,481.80,SUP008,464,True
+PRD000020,Phone Television,Home & Garden,Furniture,Major,14.59,30.93,SUP004,294,False
+PRD000021,Cover Network,Sports,Apparel,All,244.43,413.09,SUP002,72,False
+PRD000022,Right They,Sports,Apparel,Cut,424.48,1175.81,SUP004,341,False
+PRD000023,Rather Necessary,Sports,Accessories,Wind,161.99,309.40,SUP005,93,False
+PRD000024,Expert Water,Groceries,Dairy,Significant,450.89,595.17,SUP003,64,True
+PRD000025,Child Former,Electronics,Phones,Win,400.20,596.30,SUP018,188,False
+PRD000026,Add Kid,Sports,Apparel,Race,486.51,1046.00,SUP013,449,False
+PRD000027,My Structure,Clothing,Kids,And,107.80,184.34,SUP005,161,False
+PRD000028,Practice Attorney,Home & Garden,Furniture,Former,464.79,1310.71,SUP005,273,False
+PRD000029,Somebody Although,Electronics,Phones,Under,461.51,1333.76,SUP006,413,False
+PRD000030,Including Look,Clothing,Womens,Example,497.80,990.62,SUP011,39,False
