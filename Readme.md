@@ -70,3 +70,4 @@ ORDER BY
 if there is any orphaned/invalid data, log the rows and dont include in final excel'
 
 ## Video Link
+https://drive.google.com/file/d/1VJA0j6J7xEoTK30mzhJUlHU8JRLFxFR4/view?usp=sharing
